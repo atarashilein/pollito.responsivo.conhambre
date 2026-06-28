@@ -1,0 +1,13 @@
+@charset "utf-8";
+/* CSS Document */
+* {margin: 0; padding: 0;}
+body {background-color: dimgray;}
+.header {background-color: rgba(93,176,115,1.00); color: white; text-align: center;}
+
+.primero {background-color: white}
+.segundo {background-color: red; color: white;}
+
+.footer {background-color: rgba(93,176,115,1.00); color: white; text-align: center;}
+.footer a {text-decoration: none; color: white;}
+.footer a:hover {color: firebrick;}
+/*Ignore todo lo que hago con tal de poner mi spam*/
